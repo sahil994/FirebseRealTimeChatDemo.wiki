@@ -4,14 +4,15 @@
    3.  if any want help or any issues just mail me on _goyal.sahil929@gmail.com_
 
 **Project Details**
-1. Register user,login and all users list is their and select the user to whom you can talk![Register User](https://www.dropbox.com/s/22v5u9asjh686c2/device-2017-08-17-103641.png?dl=0)
-![User List](https://www.dropbox.com/s/uggxjb7furtc6aa/device-2017-08-17-111044.png?dl=0)
+1. Register user,login and all users list is their and select the user to whom you can talk!
+[SignUp Page](https://www.dropbox.com/home/FirebaseChat?preview=device-2017-08-17-103641.png)
+![Chat Message](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)[Chat Messages](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)
 
 **Contribution**
 if anyone interest in this project and want to contribute is very appreciable just mail me on _goyal.sahil929@gmail.com_
 
 **Inplementation Steps**
-![Chat Message](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)
+
 1.Go to Firebase https://firebase.google.com/
 2.Go to Firebase Developer Console.
 3.Register your app and generate the google-services.json and download it and add it in your project by going to project and paste the .json file in app

@@ -4,9 +4,11 @@
    3.  if any want help or any issues just mail me on _goyal.sahil929@gmail.com_
 
 **Project Details**
-1. Register user,login and all users list is their and select the user to whom you can talk!
-[SignUp Page](https://www.dropbox.com/home/FirebaseChat?preview=device-2017-08-17-103641.png)
-![Chat Message](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)[Chat Messages](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)
+1. Register user,login and all users list is their and select the user to whom you can talk
+ Check ScreenShots
+![SignUp Page](https://www.dropbox.com/home/FirebaseChat?preview=device-2017-08-17-103641.png)
+![Chat Message](https://www.dropbox.com/s/jnnkzz6s39zh70u/device-2017-08-17-111125.png?dl=0)
+[UserList](https://www.dropbox.com/s/uggxjb7furtc6aa/device-2017-08-17-111044.png?dl=0)
 
 **Contribution**
 if anyone interest in this project and want to contribute is very appreciable just mail me on _goyal.sahil929@gmail.com_
